@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="500" viewBox="0 0 680 500" fill="none" role="img" aria-labelledby="title description">
+  <title id="title">Fictional banking demonstration dashboard</title>
+  <desc id="description">A mock banking interface with sample account information, fictional balance and activity rows. It is explicitly marked demonstration data.</desc>
+  <defs>
+    <linearGradient id="surface" x1="44" y1="41" x2="620" y2="482" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fff"/>
+      <stop offset="1" stop-color="#f3f6fc"/>
+    </linearGradient>
+    <linearGradient id="blue" x1="84" y1="115" x2="581" y2="423" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#214578"/>
+      <stop offset="1" stop-color="#102345"/>
+    </linearGradient>
+    <filter id="shadow" x="0" y="0" width="680" height="500" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feFlood flood-opacity="0" result="background"/>
+      <feColorMatrix in="SourceAlpha" result="alpha" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0"/>
+      <feOffset dy="13"/>
+      <feGaussianBlur stdDeviation="16"/>
+      <feComposite in2="alpha" operator="out"/>
+      <feColorMatrix values="0 0 0 0 0.02 0 0 0 0 0.08 0 0 0 0 0.18 0 0 0 .23 0"/>
+      <feBlend in2="background" result="shadow"/>
+      <feBlend in="SourceGraphic" in2="shadow" result="shape"/>
+    </filter>
+  </defs>
+  <g filter="url(#shadow)">
+    <rect x="44" y="34" width="592" height="423" rx="18" fill="url(#surface)"/>
+    <path d="M62 34h556a18 18 0 0 1 18 18v55H44V52a18 18 0 0 1 18-18Z" fill="#fff"/>
+    <rect x="66" y="59" width="27" height="27" rx="8" fill="#173b65"/>
+    <path d="M73 66h13v3H73zm0 6h13v3H73zm0 6h8v3h-8z" fill="#c7dcff"/>
+    <text x="103" y="70" fill="#172944" font-family="Arial,sans-serif" font-size="11" font-weight="700" letter-spacing=".7">BEYONDTRUST</text>
+    <text x="103" y="82" fill="#8290a5" font-family="Arial,sans-serif" font-size="7" font-weight="700" letter-spacing="1.6">DEMONSTRATION WORKSPACE</text>
+    <rect x="481" y="61" width="128" height="22" rx="11" fill="#edf3ff"/>
+    <circle cx="493" cy="72" r="3" fill="#517db8"/>
+    <text x="502" y="75" fill="#355987" font-family="Arial,sans-serif" font-size="8" font-weight="700" letter-spacing=".6">DEMONSTRATION DATA</text>
+
+    <text x="74" y="132" fill="#7c899d" font-family="Arial,sans-serif" font-size="9" font-weight="700" letter-spacing="1">FICTIONAL CUSTOMER VIEW</text>
+    <text x="74" y="159" fill="#182942" font-family="Arial,sans-serif" font-size="20" font-weight="700">Welcome, Sample User</text>
+    <text x="74" y="180" fill="#78869b" font-family="Arial,sans-serif" font-size="10">A preview using invented demonstration details</text>
+
+    <rect x="74" y="203" width="532" height="116" rx="12" fill="url(#blue)"/>
+    <circle cx="548" cy="232" r="51" fill="#fff" fill-opacity=".035"/>
+    <circle cx="578" cy="283" r="58" fill="#fff" fill-opacity=".035"/>
+    <text x="96" y="231" fill="#c1d2eb" font-family="Arial,sans-serif" font-size="9" font-weight="700" letter-spacing="1">SAMPLE BALANCE · FICTIONAL</text>
+    <text x="96" y="269" fill="#fff" font-family="Arial,sans-serif" font-size="30" font-weight="700">$2,480.00</text>
+    <text x="96" y="296" fill="#b7cbe9" font-family="Arial,sans-serif" font-size="9">Example account · USD</text>
+    <rect x="486" y="220" width="94" height="24" rx="12" fill="#fff" fill-opacity=".12"/>
+    <text x="503" y="236" fill="#e0eaff" font-family="Arial,sans-serif" font-size="8" font-weight="700" letter-spacing=".7">NO REAL FUNDS</text>
+
+    <text x="76" y="351" fill="#1a2a43" font-family="Arial,sans-serif" font-size="11" font-weight="700">Recent sample activity</text>
+    <text x="518" y="351" fill="#72839a" font-family="Arial,sans-serif" font-size="8">ILLUSTRATIVE</text>
+    <circle cx="87" cy="380" r="12" fill="#eaf1fc"/>
+    <path d="M83 380h8m-3-3 3 3-3 3" stroke="#3d67a7" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="110" y="378" fill="#263650" font-family="Arial,sans-serif" font-size="9" font-weight="700">Example incoming transfer</text>
+    <text x="110" y="391" fill="#8995a7" font-family="Arial,sans-serif" font-size="7">Sample record · Fictional</text>
+    <text x="541" y="383" fill="#49715d" font-family="Arial,sans-serif" font-size="10" font-weight="700">+$125.00</text>
+    <path d="M76 405h528" stroke="#e4e9f0"/>
+    <circle cx="87" cy="428" r="12" fill="#f0edfc"/>
+    <path d="M83 428h8m-3-3 3 3-3 3" stroke="#7262a4" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="110" y="426" fill="#263650" font-family="Arial,sans-serif" font-size="9" font-weight="700">Example account activity</text>
+    <text x="110" y="439" fill="#8995a7" font-family="Arial,sans-serif" font-size="7">Sample record · Not a payment</text>
+    <text x="543" y="431" fill="#65758c" font-family="Arial,sans-serif" font-size="10" font-weight="700">$42.00</text>
+  </g>
+</svg>
